@@ -8,7 +8,7 @@ The brain viewer now loads a real segmented anatomical CAD model from BodyParts3
 
 ## Build
 
-See [BUILD_GUIDE.md](BUILD_GUIDE.md). The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`. The configured GitHub Actions workflow is set to run JVM unit tests and assemble/upload this APK on pushes, pull requests, or manual dispatch; no remote run has yet been confirmed.
+See [BUILD_GUIDE.md](BUILD_GUIDE.md). The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`. GitHub Actions runs JVM tests and assembles/uploads the APK for pushes to `main` and `phase-2/**`, pull requests, or manual dispatch. The verified [Actions run](https://github.com/sifatullahsajid8-hue/SAJID-BRAIN-/actions/runs/47619462208) includes a downloadable APK artifact retained for 14 days.
 
 ## Privacy and medical use
 

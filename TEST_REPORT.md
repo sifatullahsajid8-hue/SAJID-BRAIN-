@@ -7,7 +7,7 @@
 - Brain-model tests cover bundled GLB parsing, all 15 selectable IDs mapping to anatomy content, triangle ray picking, visibility-layer filtering, ray misses, and explicit rejection of an invalid GLB.
 - Debug APK assembly: **PASS**. The resulting APK is 21,642,661 bytes; ZIP integrity and APK v2 signature verification passed.
 - Bundled model: 5,007,360 bytes, 258,482 triangles, and 15 selectable region IDs.
-- GitHub Actions: a workflow is present in the working tree, but no remote workflow run or uploaded Actions artifact has been verified.
+- GitHub Actions: [push run 47619462208](https://github.com/sifatullahsajid8-hue/SAJID-BRAIN-/actions/runs/47619462208) and the associated PR check **PASS**. The `sajid-debug-apk` artifact was uploaded (21,117,597-byte artifact archive, 14-day retention); the downloaded 21,642,661-byte APK passed ZIP integrity and v2 signature checks.
 
 ## Device and interaction checks
 
